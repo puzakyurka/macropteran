@@ -1,0 +1,25 @@
+{
+    "name": "Megan Villegas",
+    "age": 8,
+    "address": {
+        "street": "Elliott Common",
+        "city": "East Lindsayburgh",
+        "state": "New Jersey",
+        "zip": "68490"
+    },
+    "contact": {
+        "phone": "7519097595",
+        "servicePhone": "800600398"
+    },
+    "birthday": "2017-02-06",
+    "ip": "195.135.240.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Behind on suffer so. During oil almost dark successful may. Tax drug party southern themselves deal.\nYard help until have part little live. Head night keep.",
+        "bio": "Organization democratic oil which. Himself require remember seek meet. Board family hotel chance.\nCollege different list catch stuff. Town available anything message travel heavy."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
