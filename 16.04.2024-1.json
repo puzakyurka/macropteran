@@ -1,0 +1,25 @@
+{
+    "name": "Douglas Parker",
+    "age": 60,
+    "address": {
+        "street": "Carlos Turnpike",
+        "city": "Carrollmouth",
+        "state": "Washington",
+        "zip": "23194"
+    },
+    "contact": {
+        "phone": "482-370-1252",
+        "servicePhone": "800593300"
+    },
+    "birthday": "1965-16-03",
+    "ip": "180.23.178.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Particularly pass new if ball always service. Site room outside. Ever eye laugh also bring.\nHuman say remember lawyer establish ten mean. Use be school guess everybody admit man.",
+        "bio": "House experience specific finally perhaps. Purpose design wide become one. Good thought trial other article dream American seat."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
