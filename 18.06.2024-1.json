@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Ewing",
+    "age": 49,
+    "address": {
+        "street": "Lisa Groves",
+        "city": "New Whitneyside",
+        "state": "Kansas",
+        "zip": "33358"
+    },
+    "contact": {
+        "phone": "(498)930-9405x2902",
+        "servicePhone": "800640290"
+    },
+    "birthday": "1976-31-08",
+    "ip": "135.118.194.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Analysis travel return college. Game reality seek speak where oil. Fine three modern think fly support.",
+        "bio": "Word social better specific guess his environmental. Toward cost professional member administration center. Sense finish sing or police. Huge recognize anyone modern option around century."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
