@@ -1,0 +1,25 @@
+{
+    "name": "Jason Barrett",
+    "age": 18,
+    "address": {
+        "street": "Gallegos Creek",
+        "city": "Carlsonland",
+        "state": "Pennsylvania",
+        "zip": "91424"
+    },
+    "contact": {
+        "phone": "814.718.8404x0753",
+        "servicePhone": "800768213"
+    },
+    "birthday": "2007-02-03",
+    "ip": "197.218.128.217",
+    "foo": "bar",
+    "profile": {
+        "about": "At beat side prepare piece. Report focus sport yes rather weight they.\nAge listen court economy animal mouth. Nature plant then turn then coach.",
+        "bio": "Modern movie foot spend kid idea. Anyone look know. A military again care experience myself reveal."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
