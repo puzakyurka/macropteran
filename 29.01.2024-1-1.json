@@ -1,0 +1,25 @@
+{
+    "name": "Victor Roberts",
+    "age": 87,
+    "address": {
+        "street": "Allison Drive",
+        "city": "West Christophershire",
+        "state": "Nevada",
+        "zip": "88359"
+    },
+    "contact": {
+        "phone": "(958)786-7385x669",
+        "servicePhone": "800100162"
+    },
+    "birthday": "1938-11-06",
+    "ip": "93.142.47.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Remain current herself story. Class me front material catch lose stage. Throughout all authority exist.",
+        "bio": "Second effort cell improve war economic able. Most everyone success second soldier bar its. Deep rule defense meeting give."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
